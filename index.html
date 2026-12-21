@@ -1,287 +1,422 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bhavana Gurram - Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bhavana Gurram — Full-Stack & AI Engineer</title>
+  <meta name="description" content="Portfolio of Bhavana Bramaram Gurram — Full-Stack & AI Engineer building cloud-native web systems (AWS & Azure) and production agentic AI." />
+  <meta property="og:title" content="Bhavana Gurram — Full-Stack & AI Engineer" />
+  <meta property="og:description" content="Full-Stack & AI Engineer building production web applications on AWS & Azure and stateful multi-agent AI systems." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://bhavanagurram14.github.io" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="container">
-            <div class="logo">
-                <a href="#hero"></a>
-            </div>
-            <ul class="nav-menu">
-                <li><a href="#hero">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#experience">Work Experience</a></li>
-                <li><a href="#contact">Contact</a></li>
-                <li><a href="assets/BhavanaGurram_Resume.pdf" class="resume-btn">Resume</a></li>
-            </ul>
-            <div class="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-        </div>
-    </nav>
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">BG</span>
+        <span class="brand-name">Bhavana Gurram</span>
+      </a>
 
+      <nav class="nav-links" id="navMenu" aria-label="Primary navigation">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <a href="assets/BhavanaGurram_Resume.pdf" class="nav-resume" target="_blank" rel="noopener noreferrer">Resume</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle color theme" title="Toggle light/dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <button id="menuToggle" class="icon-btn mobile-only" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
     <!-- Hero Section -->
-    <section id="hero" class="hero">
-        <div class="hero-content">
-            <h1>Bhavana Gurram</h1>
-            <p class="tagline">Full Stack Developer with 3 years of industry experience</p>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Full-Stack &amp; AI Engineer · Dallas, TX</span>
+            </div>
+
+            <h1>Building scalable cloud systems &amp; production agentic AI.</h1>
+
+            <p class="hero-subtitle">
+              I'm <strong>Bhavana Bramaram Gurram</strong>—a software engineer specializing in
+              Java/Spring Boot, React/TypeScript, Python, and cloud automation across
+              <strong>AWS</strong> and <strong>Microsoft Azure</strong>. From LLM voice agents
+              handling 3,000+ monthly calls to stateful LangGraph workflows, I build systems
+              designed for real-world reliability.
+            </p>
+
+            <div class="hero-cta">
+              <a href="#projects" class="btn btn-primary">View Projects</a>
+              <a href="assets/BhavanaGurram_Resume.pdf" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+                Resume (PDF)
+              </a>
+            </div>
+
+            <div class="social-row">
+              <a href="https://github.com/bhavanagurram14" target="_blank" rel="noopener noreferrer" class="text-link">GitHub</a>
+              <span class="sep" aria-hidden="true">/</span>
+              <a href="https://www.linkedin.com/in/bhavana-gurram-714633193/" target="_blank" rel="noopener noreferrer" class="text-link">LinkedIn</a>
+              <span class="sep" aria-hidden="true">/</span>
+              <a href="mailto:bhavanagurram14@gmail.com" class="text-link">bhavanagurram14@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="hero-portrait">
+            <div class="portrait-frame">
+              <img src="assets/profile.jpg" alt="Portrait of Bhavana Gurram" loading="eager" />
+            </div>
+          </div>
         </div>
+
+        <!-- Impact Metrics Strip -->
+        <div class="metrics-strip" aria-label="Career impact highlights">
+          <div class="metric-item">
+            <span class="metric-value">62%</span>
+            <span class="metric-label">Faster call handle time via Voice AI (3,000+ calls/mo)</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">90%</span>
+            <span class="metric-label">Bundle payload reduction (3.5MB &rarr; 377KB, 820ms loads)</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">10,000+</span>
+            <span class="metric-label">Clients served on automated tax compliance workflows</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">400k+</span>
+            <span class="metric-label">Monthly healthcare notifications &amp; 300 hrs/mo automated</span>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <div class="about-content">
-                <div class="about-left">
-                    <div class="about-image">
-                        <img src="assets/profile.jpg" alt="Profile Picture">
-                    </div>
-                    <div class="info-grid">
-                        <div class="info-item">
-                            <strong>Name:</strong>
-                            <span>Bhavana Bramaram Gurram</span>
-                        </div>
-                        <div class="info-item">
-                            <strong>Profile:</strong>
-                            <span>Full Stack Developer</span>
-                        </div>
-                        <div class="info-item">
-                            <strong>Email:</strong>
-                            <span>bhavanagurram14@gmail.com</span>
-                        </div>
-                    </div>
-                    <a href="assets/BhavanaGurram_Resume.pdf" class="btn-primary">Download Resume</a>
-                </div>
-                
-                <div class="about-right">
-                    <h3>About Me</h3>
-                    <p class="about-description">
-                        I am a Software Developer passionate about building automation solutions that solve real-world problems at scale. I specialize in full-stack development and enjoy designing systems that are efficient, reliable, and user-friendly.
-                        I am eager to collaborate with talented teams and contribute to innovative, impactful projects.
-                    </p>
-                </br>
-                    <h3 class="skills-heading">Skills</h3>
-                    <div class="skills-grid">
-                    <!-- COPY all your skill blocks here -->
-                     <div class="skill">
-                       <div class="skill-name">Java</div>
-                        <div class="skill-bar">
-                         <div class="skill-progress" style="width: 85%"></div>
-                        </div>
-                        <div class="skill-percent">85%</div>
-                      </div>
-
-                      <div class="skill">
-                       <div class="skill-name">C#</div>
-                        <div class="skill-bar">
-                         <div class="skill-progress" style="width: 85%"></div>
-                        </div>
-                        <div class="skill-percent">85%</div>
-                      </div>
-
-                      <div class="skill">
-                       <div class="skill-name">MySQL</div>
-                        <div class="skill-bar">
-                         <div class="skill-progress" style="width: 85%"></div>
-                        </div>
-                        <div class="skill-percent">85%</div>
-                      </div>
-
-                      <div class="skill">
-                       <div class="skill-name">React</div>
-                        <div class="skill-bar">
-                         <div class="skill-progress" style="width: 75%"></div>
-                        </div>
-                        <div class="skill-percent">75%</div>
-                      </div>
-
-                      <div class="skill">
-                       <div class="skill-name">JavaScript</div>
-                        <div class="skill-bar">
-                         <div class="skill-progress" style="width: 75%"></div>
-                        </div>
-                        <div class="skill-percent">75%</div>
-                      </div>
-
-                      <div class="skill">
-                       <div class="skill-name">Python</div>
-                        <div class="skill-bar">
-                         <div class="skill-progress" style="width: 75%"></div>
-                        </div>
-                        <div class="skill-percent">65%</div>
-                      </div>
-                   </div>
-                </div>
-            </div>
+    <!-- Selected Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Selected Work</span>
+          <h2>Projects</h2>
+          <p class="section-desc">End-to-end systems combining clean software architecture with modern AI orchestration.</p>
         </div>
+
+        <div class="projects-layout">
+          <!-- Flagship Featured Project -->
+          <article class="project-card featured-card reveal">
+            <div class="project-meta">
+              <span class="badge badge-accent">Featured · AI &amp; Full-Stack</span>
+              <a href="https://github.com/bhavanagurram14/omniagent" target="_blank" rel="noopener noreferrer" class="card-link">
+                GitHub &rarr;
+              </a>
+            </div>
+            <h3>OmniAgent — Autonomous Support Operations</h3>
+            <p class="project-summary">
+              Event-driven, stateful multi-agent customer support platform built with LangGraph
+              (<code>StateGraph</code> + <code>MemorySaver</code>) and Gemini. Routes customer queries across
+              specialized Triage, Billing, Shipping, and FAQ agents while enforcing production safeguards.
+            </p>
+            <ul class="project-highlights">
+              <li><strong>Human-in-the-Loop Interrupts:</strong> Pauses high-risk refund executions via <code>interrupt_before</code> checkpoints until approved or rejected from a live Supervisor Console.</li>
+              <li><strong>Resilience &amp; Chaos Testing:</strong> Built a dynamic fault-injection panel simulating 504 carrier outages and 4s API latency alongside automated Pytest suites.</li>
+              <li><strong>Real-Time Observability:</strong> Split operations dashboard tracking active graph state, resolved customer context, and step-by-step execution traces.</li>
+            </ul>
+            <div class="tag-list">
+              <span>Python</span>
+              <span>LangGraph</span>
+              <span>Gemini API</span>
+              <span>FastAPI</span>
+              <span>React</span>
+              <span>TypeScript</span>
+              <span>SQLite</span>
+              <span>Pytest</span>
+            </div>
+          </article>
+
+          <!-- Secondary Project 1 -->
+          <article class="project-card reveal">
+            <div class="project-meta">
+              <span class="badge">Full-Stack · Java</span>
+              <a href="https://github.com/bhavanagurram14/ContentManagementSystem" target="_blank" rel="noopener noreferrer" class="card-link">
+                GitHub &rarr;
+              </a>
+            </div>
+            <h3>Blog CMS Platform</h3>
+            <p class="project-summary">
+              Full-stack content management system featuring JWT + BCrypt authentication, full post lifecycle
+              workflows (Draft, Published, Archived), multi-tag and category search, and containerized backend services.
+            </p>
+            <div class="tag-list">
+              <span>Java</span>
+              <span>Spring Boot</span>
+              <span>Spring Security</span>
+              <span>MySQL</span>
+              <span>React</span>
+              <span>Docker</span>
+            </div>
+          </article>
+
+          <!-- Secondary Project 2 -->
+          <article class="project-card reveal">
+            <div class="project-meta">
+              <span class="badge">Full-Stack · .NET</span>
+              <a href="https://github.com/bhavanagurram14/BudgetTracker" target="_blank" rel="noopener noreferrer" class="card-link">
+                GitHub &rarr;
+              </a>
+            </div>
+            <h3>BudgetWise — Expense &amp; Budget Analytics</h3>
+            <p class="project-summary">
+              Multi-user personal finance and monthly budget platform with clean Repository/Service layering,
+              RESTful APIs documented with Swagger, JWT authorization, and interactive spending visualizations.
+            </p>
+            <div class="tag-list">
+              <span>C#</span>
+              <span>ASP.NET Core</span>
+              <span>Entity Framework</span>
+              <span>MySQL</span>
+              <span>React</span>
+              <span>JWT</span>
+            </div>
+          </article>
+        </div>
+      </div>
     </section>
 
-
-
-
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <div class="container">
-            <div class="section-header">
-                <h2>Projects</h2>
-                <p>Learn practically!</p>
-            </div>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="./assets/project1.png" alt="Project 1">
-                    </div>
-                    <div class="project-content">
-                        <h3>BudgetWise - Expense Tracking & Budget Management System</h3>
-                        <p>A full-stack e-commerce application built with React, C#, and MySQL. 
-                            Implemented Repository Pattern and Service Layer for clean separation of concerns
-                            ,created RESTful API with JWT authentication and authorization,
-                            ,designed SQL Server database schema with Entity Framework Core Code-First migrations
-                            ,developed responsive React UI with real-time budget analytics and data visualization</p>
-                        <a href="https://github.com/bhavanagurram14/BudgetTracker" class="project-link">View on GitHub <i class="fas fa-external-link-alt"></i></a>
-                    </div>
-                </div>
-                
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/project2.jpg" alt="Project 2">
-                    </div>
-                    <div class="project-content">
-                        <h3>Blog/Content Management System</h3>
-                        <p>Built a secure full-stack content management platform with JWT-based authentication, enabling users to create, edit, and manage posts. The application supports search, filtering, categories, and multi-tagging, along with post statuses (Draft, Published, Archived). Users can manage their content through a personalized dashboard, and the interface is fully responsive across all devices.</p>
-                        <a href="https://github.com/bhavanagurram14/ContentManagementSystem" class="project-link">View on GitHub <i class="fas fa-external-link-alt"></i></a>
-                    </div>
-                </div>
-                
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/project3.jpg" alt="Project 3">
-                    </div>
-                    <div class="project-content">
-                        <h3>EBeats Mobile Application</h3>
-                        <p>Developed as part of a 4-member team, EBeats is a mobile application built with Android Studio and Firebase, leveraging Google APIs to digitize and streamline police patrolling. The app replaces traditional security logs and manual reporting, allowing higher officials to monitor patrol completion across multiple beats in real time. It enhances transparency, security, and efficiency in patrolling operations.</p>
-                        <a href="https://github.com/bhavanagurram14/MainPage" class="project-link">View on GitHub <i class="fas fa-external-link-alt"></i></a>
-                    </div>
-                </div>
-                
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/project4.jpg" alt="Project 4">
-                    </div>
-                    <div class="project-content">
-                        <h3>E-cell Web Development</h3>
-                        <p>Developed the Entrepreneurship Cell website for NIT Andhra Pradesh as part of a 2-member team using HTML, CSS, JavaScript, and Bootstrap. The platform provides students with centralized access to event information and enables online registration for upcoming activities.</p>
-                        <a href="https://github.com/bhavanagurram14/EcellNITap.github.io" class="project-link">View on GitHub <i class="fas fa-external-link-alt"></i></a>
-                    </div>
-                </div>
-            </div>
+    <!-- Work Experience -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Career</span>
+          <h2>Experience</h2>
         </div>
+
+        <div class="experience-list">
+          <article class="exp-item reveal">
+            <div class="exp-aside">
+              <span class="exp-date">Mar 2026 &ndash; Present</span>
+              <span class="exp-location">Dallas, TX</span>
+            </div>
+            <div class="exp-body">
+              <div class="exp-title-row">
+                <h3>Full Stack Engineer</h3>
+                <span class="exp-company">DebtBlue</span>
+              </div>
+              <ul>
+                <li>Report directly to the CTO and lead debt settlement automation and CRM integrations using <strong>Java, Spring Boot, and React/TypeScript</strong>, contributing to a <strong>20% increase</strong> in department revenue.</li>
+                <li>Co-engineered <em>Bailey</em>, an LLM-powered voice AI agent (<strong>Retell &amp; AWS Bedrock</strong>) integrated with custom n8n/CRM real-time verification, cutting average call handle time by <strong>62%</strong> and automating <strong>3,000+ monthly calls</strong>.</li>
+                <li>Migrated a legacy Angular/jQuery app to <strong>React + Spring Boot with AWS Cognito SSO</strong>, reducing bundle payload by <strong>90%</strong> (3.5MB &rarr; 377KB) and achieving <strong>820ms</strong> page loads.</li>
+                <li>Built and deployed cloud automation and full-stack applications on <strong>Microsoft Azure</strong> using Function Apps, Logic Apps, Azure Data Factory (ADF), and automated CI/CD deployment pipelines.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="exp-item reveal">
+            <div class="exp-aside">
+              <span class="exp-date">Feb 2025 &ndash; Feb 2026</span>
+              <span class="exp-location">Dallas, TX</span>
+            </div>
+            <div class="exp-body">
+              <div class="exp-title-row">
+                <h3>Software Developer</h3>
+                <span class="exp-company">Paycom</span>
+              </div>
+              <ul>
+                <li>Built and tested desktop and web applications using <strong>Java, Spring Boot, React, TypeScript, and MySQL</strong> to automate tax reporting across 50 U.S. states and 4 international regions for <strong>10,000+ clients</strong>.</li>
+                <li>Contributed to internal <strong>AI-assisted developer tooling</strong> integrating coding agents with Jira and GitLab for requirements-aware code analysis and merge request reviews.</li>
+                <li>Engineered Python data validation and XML/PDF regulatory transformation pipelines, reducing manual effort by <strong>67%</strong> during peak filing periods.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="exp-item reveal">
+            <div class="exp-aside">
+              <span class="exp-date">May 2024 &ndash; Aug 2024</span>
+              <span class="exp-location">Dallas, TX</span>
+            </div>
+            <div class="exp-body">
+              <div class="exp-title-row">
+                <h3>Software Developer Intern</h3>
+                <span class="exp-company">Paycom</span>
+              </div>
+              <ul>
+                <li>Built and deployed a full-stack HR recruitment survey platform using <strong>Java, Spring Boot, React, TypeScript, and MySQL</strong>, automating email distribution, storage, and hiring analytics.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="exp-item reveal">
+            <div class="exp-aside">
+              <span class="exp-date">Feb 2023 &ndash; Dec 2024</span>
+              <span class="exp-location">Richardson, TX</span>
+            </div>
+            <div class="exp-body">
+              <div class="exp-title-row">
+                <h3>Student Assistant</h3>
+                <span class="exp-company">University of Texas at Dallas</span>
+              </div>
+              <ul>
+                <li>Mentored <strong>100+</strong> undergraduate students and instructed <strong>45+</strong> students in Java, Python, TypeScript, and JavaScript, covering OOP and Data Structures.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="exp-item reveal">
+            <div class="exp-aside">
+              <span class="exp-date">Jul 2021 &ndash; Dec 2022</span>
+              <span class="exp-location">Hyderabad, India</span>
+            </div>
+            <div class="exp-body">
+              <div class="exp-title-row">
+                <h3>Software Developer</h3>
+                <span class="exp-company">Deloitte USI Consulting</span>
+              </div>
+              <ul>
+                <li>Developed onboarding automation services using <strong>Java, MQExplorer, and DB2</strong>, saving <strong>300 hours/month</strong> for Kentucky's KHIE and New Mexico's ASPEN healthcare platforms.</li>
+                <li>Built a patient notification service using IIB, DataPower, and DB2 transmitting <strong>400,000+ notifications/month</strong>, alongside secured SOAP and REST microservices.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <!-- Work Experience Section -->
-    <section id="experience" class="experience">
-        <div class="container">
-            <div class="section-header">
-                <h2>Work Experience</h2>
-            </div>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <h3>Software Developer at Paycom</h3>
-                        <p class="timeline-date">January 2025 - Present</p>
-                        <p>Built and maintained scalable desktop and web applications using C#, .NET, and SQL Server to automate tax reporting and filing workflows across all 50 U.S. states and multiple international regions, supporting compliance for over 10,000 clients. Designed and processed regulatory XML and PDF documents, collaborated with cross-functional teams to deliver production-ready solutions, and implemented automation that reduced manual effort by 67% while improving accuracy and meeting strict SLA and audit requirements.</p>
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <h3>Software Engineer Intern at Paycom</h3>
-                        <p class="timeline-date">May 2024 - August 2024</p>
-                        <p>Built a full-stack HR survey platform using C#, React, and SQL Server to automate feedback collection, streamline hiring workflows, and provide data-driven insights through an analytics dashboard.</p>
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <h3>Student Assistant at University of Texas at Dallas</h3>
-                        <p class="timeline-date">Feb 2023 - December 2024</p>
-                        <p> Supported and mentored 100+ undergraduate students by collaborating with professors to create and grade assignments, providing
-detailed feedback, and ensuring accurate assessment of coursework.
-• Instructed 45+ students in Java, Python, and JavaScript, teaching core concepts such as Object-Oriented Programming, Data
-Structures, and Operating Systems, strengthening students’ practical programming skills.</p>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <h3>Software Developer at Deloitte USI Consulting</h3>
-                        <p class="timeline-date">July 2021 - December 2022</p>
-                        <p>Worked on state government healthcare and benefits systems, building integration and automation solutions using Java, IIB, Datapower, and DB2. Developed onboarding automation that reduced manual effort by 300 hours per month and built a patient notification service handling over 400,000 messages monthly, while also enhancing SOAP and REST services for data security and system integrations.</p>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <h3>Summer Research Intern</h3>
-                        <p class="timeline-date">May 2019 - July 2019</p>
-                        <p> Implemented Stock Prediction and classification problem using Adaline and neural networks. 
-Worked on various algorithms such as genetic algorithm, logistic regression, neural networks. 
-Acquired a promising accuracy of 74%. </p>
-                    </div>
-                </div>
-
-            </div>
+    <!-- Skills & Credentials -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Capabilities</span>
+          <h2>Technical Stack &amp; Credentials</h2>
         </div>
+
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <h3>AI &amp; LLM Engineering</h3>
+            <div class="tag-list">
+              <span>LangGraph</span>
+              <span>AWS Bedrock</span>
+              <span>Retell Voice AI</span>
+              <span>Gemini API</span>
+              <span>n8n</span>
+              <span>AI Coding Agents</span>
+              <span>Multi-Agent Workflows</span>
+              <span>Human-in-the-Loop</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <h3>Backend &amp; APIs</h3>
+            <div class="tag-list">
+              <span>Java</span>
+              <span>Spring Boot</span>
+              <span>Spring Cloud</span>
+              <span>Python</span>
+              <span>FastAPI</span>
+              <span>C# / ASP.NET Core</span>
+              <span>Node.js</span>
+              <span>Hibernate / JPA</span>
+              <span>REST &amp; SOAP</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <h3>Frontend</h3>
+            <div class="tag-list">
+              <span>TypeScript</span>
+              <span>JavaScript</span>
+              <span>React</span>
+              <span>Vite</span>
+              <span>HTML / CSS</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <h3>Cloud, Data &amp; DevOps</h3>
+            <div class="tag-list">
+              <span>AWS (EC2, S3, Lambda, Step Functions, Cognito, CloudWatch)</span>
+              <span>Azure (Function Apps, Logic Apps, Data Factory)</span>
+              <span>CI/CD Pipelines</span>
+              <span>PostgreSQL</span>
+              <span>MySQL</span>
+              <span>DB2</span>
+              <span>Docker</span>
+              <span>Git</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education & Certification -->
+        <div class="credentials-row reveal">
+          <div class="credential-card">
+            <span class="cred-type">Education</span>
+            <h4>M.S. in Computer Science</h4>
+            <p>University of Texas at Dallas · GPA 3.91 · 2023 &ndash; 2024</p>
+          </div>
+          <div class="credential-card">
+            <span class="cred-type">Education</span>
+            <h4>B.Tech in Computer Science &amp; Engineering</h4>
+            <p>NIT Andhra Pradesh · 2017 &ndash; 2021</p>
+          </div>
+          <div class="credential-card">
+            <span class="cred-type">Certification</span>
+            <h4>AWS Certified Cloud Practitioner</h4>
+            <p>Amazon Web Services</p>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <div class="section-header">
-                <h2>Get In Touch</h2>
-                <p>I'm currently looking for opportunities!</p>
-            </div>
-            <div class="contact-content">
-                <div class="contact-info">
-                    <div class="contact-item">
-                        <i class="fas fa-envelope"></i>
-                        <a href="mailto:bhavanagurram14@gmail.com">Email</a>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fab fa-linkedin"></i>
-                        <a href="https://www.linkedin.com/in/bhavana-gurram-714633193/" target="_blank">LinkedIn Profile</a>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fab fa-github"></i>
-                        <a href="https://github.com/bhavanagurram14" target="_blank">GitHub Profile</a>
-                    </div>
-                </div>
-            </div>
+    <!-- Contact -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact-inner">
+        <span class="eyebrow">Get In Touch</span>
+        <h2>Let's build something meaningful.</h2>
+        <p class="contact-desc">
+          Open to mid-level <strong>Full-Stack Engineer</strong> and <strong>AI Engineer</strong> roles.
+          Feel free to reach out directly via email or LinkedIn.
+        </p>
+        <div class="contact-actions">
+          <a href="mailto:bhavanagurram14@gmail.com" class="btn btn-primary">bhavanagurram14@gmail.com</a>
+          <a href="https://www.linkedin.com/in/bhavana-gurram-714633193/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
+          <a href="https://github.com/bhavanagurram14" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub</a>
         </div>
+      </div>
     </section>
+  </main>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <p>&copy; Copyright <strong>BhavanaGurram</strong>. All Rights Reserved</p>
-        </div>
-    </footer>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Bhavana Bramaram Gurram</p>
+      <a href="#top" class="text-link">Back to top &uarr;</a>
+    </div>
+  </footer>
 
-    <script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
